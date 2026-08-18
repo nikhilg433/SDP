@@ -1,0 +1,158 @@
+/* BACKGROUND */
+.dashboard-container {
+  background: radial-gradient(circle at 20% 20%, #1e3a8a, transparent),
+              radial-gradient(circle at 80% 80%, #0ea5e9, transparent),
+              #020617;
+  color: #e2e8f0;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  color: #22c55e;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logout-btn {
+  background: #ef4444;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* STATUS */
+.status-bar {
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.safe {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+}
+
+.alert {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+/* GRID */
+.main-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* CARDS */
+.card {
+  background: rgba(17, 24, 39, 0.6);
+  backdrop-filter: blur(15px);
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* LIVE FEED */
+.live-feed img {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid rgba(34,197,94,0.6);
+  box-shadow: 0 0 15px rgba(34,197,94,0.4);
+}
+
+/* SNAPSHOTS */
+.snap-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.snapshot-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.snap-card {
+  background: rgba(15, 23, 42, 0.8);
+  padding: 8px;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.snap-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgba(14,165,233,0.3);
+}
+
+.snap-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.error {
+  color: #ef4444;
+}
+.alert-active {
+  animation: redPulse 1s infinite;
+}
+
+@keyframes redPulse {
+  0% { box-shadow: 0 0 0px rgba(239, 68, 68, 0.5); }
+  50% { box-shadow: 0 0 25px rgba(239, 68, 68, 0.8); }
+  100% { box-shadow: 0 0 0px rgba(239, 68, 68, 0.5); }
+}
+.stats-bar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  flex: 1;
+  background: rgba(30, 41, 59, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.05);
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+}
+
+.dashboard-container {
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,20 @@
+# Python virtual envs
+.venv/
+venv/
+ROI/detection/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node
+webdashboard/frontend/node_modules/
+
+# Secrets
+.env
+**/firebase-adminsdk.json
+
+# Face data / captured footage — keep private
+ROI/detection/known_faces/
+ROI/detection/snapshots/
+ROI/detection/static/snapshots/
